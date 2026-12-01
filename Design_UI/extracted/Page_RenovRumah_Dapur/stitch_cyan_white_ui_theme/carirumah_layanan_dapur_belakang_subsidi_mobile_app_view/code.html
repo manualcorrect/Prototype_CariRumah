@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-error": "#ffffff", "on-primary": "#ffffff", "surface-dim": "#ded8e0", "inverse-primary": "#cfbcff", "on-tertiary-fixed": "#241a00", "surface-container-lowest": "#ffffff", "error": "#ba1a1a", "error-container": "#ffdad6", "on-surface": "#1d1b20", "outline": "#7a7582", "surface-container-highest": "#e6e0e9", "secondary-container": "#e1d4fd", "tertiary-container": "#c9a74d", "on-tertiary": "#ffffff", "on-background": "#1d1b20", "on-secondary-fixed-variant": "#4b4263", "surface-bright": "#fdf7ff", "on-secondary-container": "#645a7d", "surface-variant": "#e6e0e9", "surface-container-high": "#ece6ee", "background": "#fdf7ff", "on-secondary": "#ffffff", "primary-container": "#6750a4", "surface-tint": "#6750a4", "secondary-fixed": "#e9ddff", "tertiary-fixed": "#ffdf93", "primary-fixed-dim": "#cfbcff", "tertiary-fixed-dim": "#e7c365", "on-primary-container": "#e0d2ff", "outline-variant": "#cbc4d2", "secondary-fixed-dim": "#cdc0e9", "on-tertiary-fixed-variant": "#594400", "surface-container": "#f2ecf4", "on-primary-fixed": "#22005d", "primary": "#4f378a", "inverse-on-surface": "#f5eff7", "primary-fixed": "#e9ddff", "on-primary-fixed-variant": "#4f378a", "on-tertiary-container": "#503d00", "surface-container-low": "#f8f2fa", "on-surface-variant": "#494551", "tertiary": "#765b00", "inverse-surface": "#322f35", "on-error-container": "#93000a", "on-secondary-fixed": "#1f1635", "surface": "#fdf7ff", "secondary": "#63597c" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2.5rem", "space-sm": "0.5rem", "gutter-sm": "1rem", "space-md": "1rem", "margin": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin-sm": "1rem", "gutter": "1.5rem" }, fontFamily: { "currency-stat": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"] }, fontSize: { "currency-stat": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "800" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600" }], "headline-xl": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-sm": ["12px", { lineHeight: "18px", fontWeight: "400" }], "display-lg-mobile": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "800" }], "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "800" }], "headline-lg": ["28px", { lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "700" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.03em", fontWeight: "700" }], "headline-sm": ["18px", { lineHeight: "26px", fontWeight: "600" }], "headline-xl-mobile": ["26px", { lineHeight: "34px", letterSpacing: "-0.015em", fontWeight: "700" }], "headline-md": ["22px", { lineHeight: "30px", letterSpacing: "-0.01em", fontWeight: "600" }], "body-md": ["14px", { lineHeight: "22px", fontWeight: "400" }], "body-lg": ["16px", { lineHeight: "26px", fontWeight: "400" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-sm flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><button aria-label="Kembali" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Renovasi Dapur Subsidi</h1><span class="material-symbols-outlined text-[16px] text-tertiary flex-shrink-0" title="Verified FLPP Partner">verified</span></div><span class="font-label-sm text-label-sm text-on-surface-variant truncate">CariRumah Renov FLPP • Garansi Resmi</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Bagikan Layanan" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface hover:bg-surface-container active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full">
+<!-- Anchor Navigation Pill Bar -->
+<div class="sticky top-16 z-40 bg-surface/90 backdrop-blur-md px-gutter-sm py-space-sm flex items-center gap-space-xs overflow-x-auto shadow-sm">
+<a class="px-space-md py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap transition-transform active:scale-95 shadow-sm" href="#ringkasan">Ringkasan</a>
+<a class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:bg-secondary-container" href="#simulasi-cad">Simulasi 3D CAD</a>
+<a class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:bg-secondary-container" href="#spesifikasi">Spesifikasi Material</a>
+<a class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:bg-secondary-container" href="#galeri-proyek">Galeri Hasil Selesai</a>
+<a class="px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md whitespace-nowrap active:bg-secondary-container" href="#ulasan-warga">Ulasan Warga</a>
+</div>
+<div class="px-gutter-sm pt-space-md flex flex-col gap-space-md" id="ringkasan">
+<!-- Hero Showcase Card -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest shadow-md flex flex-col">
+<div class="relative w-full h-56 bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A brightly lit, modern Indonesian subsidized housing kitchen renovation extension with high ceiling skylight, clean white ceramic countertop, stainless steel sink, warm led downlight, and neat ventilation ducting in a residential neighborhood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTh-3FqqbluKMOcVvAVWlb8H_F6yukrZZOf-uiV0mk3JG3PA9RHbJUu5sK-rKI-mC8nrTz0uiUCMtUMeW2b9p4GKCyBcknUxsBh-CZFAngzIx-yob3DtCo3nxrxoYLpj6yq-HrayPopuo5Hutg-8f9UfEkBysXQOyyqOy4ocduLYLyrm0thA2_QBe-Gj2o-WNnDglksom8dIshXLPHh7LvICtpdWs7vzQ9-t_kYPKGCHzXNyGAMJbK1g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-black/30"></div>
+<div class="absolute top-space-sm left-space-sm flex flex-wrap gap-1.5">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">home_pin</span>
+            Khusus FLPP 30/60 &amp; 36/60
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+            Garansi 1 Tahun Anti Bocor
+          </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface tracking-tight">
+          Dapur Belakang Tertutup Rapi &amp; Bebas Pengap
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Ubah sisa tanah terbuka belakang rumah subsidi Anda menjadi area dapur bersih, terang, dan higienis tanpa merusak integritas dinding utama developer.
+        </p>
+<!-- 3 Key Guarantee Badges -->
+<div class="grid grid-cols-3 gap-2 pt-space-xs">
+<div class="flex flex-col items-center text-center p-2.5 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold mt-1">Garansi 365 Hari</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant leading-tight">Rembebes &amp; Retak</span>
+</div>
+<div class="flex flex-col items-center text-center p-2.5 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">foundation</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold mt-1">Pondasi Mandiri</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant leading-tight">Hebel SNI Kokoh</span>
+</div>
+<div class="flex flex-col items-center text-center p-2.5 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">speed</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold mt-1">5-7 Hari Kerja</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant leading-tight">Rapi Langsung Pakai</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive 3D Technical CAD Simulation Section -->
+<div class="px-gutter-sm pt-space-lg flex flex-col gap-space-sm" id="simulasi-cad">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Engineering Blueprint</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Simulasi CAD Dapur Sisa Lahan</h3>
+</div>
+<span class="flex items-center gap-1 px-2 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">view_in_ar</span> 3D Live
+      </span>
+</div>
+<!-- Model Switcher Radio-style Tabs -->
+<div class="flex gap-1.5 p-1 bg-surface-container-high rounded-xl overflow-x-auto">
+<button class="cad-tab-btn flex-1 py-1.5 px-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md text-center whitespace-nowrap shadow-sm transition-all" id="cad-btn-l-shape" onclick="switchCadModel('l-shape')">
+        L-Shape Keramik
+      </button>
+<button class="cad-tab-btn flex-1 py-1.5 px-3 rounded-lg text-on-surface-variant font-label-md text-label-md text-center whitespace-nowrap transition-all" id="cad-btn-skylight" onclick="switchCadModel('skylight')">
+        Skylight Buka-Tutup
+      </button>
+<button class="cad-tab-btn flex-1 py-1.5 px-3 rounded-lg text-on-surface-variant font-label-md text-label-md text-center whitespace-nowrap transition-all" id="cad-btn-laundry" onclick="switchCadModel('laundry')">
+        Dapur + Cuci Jemur
+      </button>
+</div>
+<!-- CAD Interactive Viewer Canvas Simulator -->
+<div class="relative w-full rounded-xl bg-on-surface text-surface overflow-hidden shadow-lg p-space-md flex flex-col">
+<!-- Grid blueprint canvas background -->
+<div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(circle, #cfbcff 1px, transparent 1px); background-size: 16px 16px;"></div>
+<!-- Top info bar -->
+<div class="relative z-10 flex items-center justify-between border-none pb-2">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+<span class="font-label-md text-label-md font-bold text-primary-fixed" id="cad-model-title">Tipe Standar: L-Shape Keramik Glazed</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline-variant font-mono">Skala 1:25</span>
+</div>
+<!-- Simulated Wireframe Vector / 3D Layout -->
+<div class="relative z-10 my-3 w-full h-48 bg-surface-container-highest/10 rounded-lg flex items-center justify-center overflow-hidden">
+<svg class="w-full h-full text-inverse-primary transition-all duration-300" id="cad-svg-canvas" viewbox="0 0 340 200">
+<!-- Isometric Grid Floor -->
+<polygon fill="none" opacity="0.4" points="170,25 315,95 170,165 25,95" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1.2"></polygon>
+<line opacity="0.3" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.8" x1="170" x2="170" y1="25" y2="165"></line>
+<line opacity="0.3" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.8" x1="25" x2="315" y1="95" y2="95"></line>
+<!-- Back Retaining Walls (Hebel Mandiri) -->
+<polygon fill="currentColor" fill-opacity="0.08" points="25,95 170,25 170,110 25,180" stroke="currentColor" stroke-width="1.8"></polygon>
+<polygon fill="currentColor" fill-opacity="0.12" points="170,25 315,95 315,180 170,110" stroke="currentColor" stroke-width="1.8"></polygon>
+<!-- Concrete Kitchen Table (Cor Dak 8cm) -->
+<g class="transition-transform duration-300" id="cad-countertop">
+<polygon fill="#cfbcff" fill-opacity="0.3" points="50,140 120,105 155,122 85,157" stroke="#e0d2ff" stroke-width="1.6"></polygon>
+<polygon fill="#4f378a" fill-opacity="0.6" points="50,140 85,157 85,178 50,161" stroke="#e0d2ff" stroke-width="1.2"></polygon>
+<polygon fill="#6750a4" fill-opacity="0.5" points="85,157 155,122 155,143 85,178" stroke="#e0d2ff" stroke-width="1.2"></polygon>
+<!-- Sink Cutout -->
+<ellipse cx="98" cy="133" fill="#1d1b20" rx="14" ry="7" stroke="#ffdf93" stroke-width="1.2"></ellipse>
+</g>
+<!-- Sloped Roof Beam (C75 Baja Ringan) -->
+<line stroke="#ffdf93" stroke-linecap="round" stroke-width="2" x1="25" x2="170" y1="95" y2="5"></line>
+<line stroke="#ffdf93" stroke-linecap="round" stroke-width="2" x1="315" x2="170" y1="95" y2="5"></line>
+<polygon fill="#ffdf93" fill-opacity="0.1" points="25,95 170,5 315,95 170,25" stroke="#ffdf93" stroke-dasharray="4 2" stroke-width="1"></polygon>
+<!-- Dynamic Callout Pins -->
+<g transform="translate(195, 60)">
+<circle cx="0" cy="0" fill="#4f378a" r="10" stroke="#ffffff" stroke-width="1.5"></circle>
+<text fill="#ffffff" font-family="Plus Jakarta Sans" font-size="9" font-weight="bold" text-anchor="middle" x="0" y="3.5">12°</text>
+</g>
+<g transform="translate(98, 115)">
+<circle cx="0" cy="0" fill="#765b00" r="10" stroke="#ffffff" stroke-width="1.5"></circle>
+<text fill="#ffffff" font-family="Plus Jakarta Sans" font-size="8" font-weight="bold" text-anchor="middle" x="0" y="3.5">SS</text>
+</g>
+</svg>
+<!-- Technical Spec Floating Tags on Blueprint -->
+<div class="absolute bottom-2 left-2 flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-black/60 backdrop-blur-sm text-[10px] font-mono text-inverse-primary">Lahan: 3.00 × 2.20 m</span>
+<span class="px-2 py-0.5 rounded bg-black/60 backdrop-blur-sm text-[10px] font-mono text-inverse-primary">Tinggi: 3.40 m</span>
+</div>
+<div class="absolute top-2 right-2">
+<span class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container text-[10px] font-mono">Kemiringan Atap: 12° Anti Tempias</span>
+</div>
+</div>
+<!-- Dimensions & Spec Accordion Detail -->
+<div class="relative z-10 flex flex-col gap-1.5 pt-1">
+<div class="flex items-center justify-between text-[11px] text-surface-container-highest">
+<span class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">architecture</span> Meja Dapur: Beton Bertulang 8cm
+          </span>
+<span class="text-secondary-fixed font-bold">SNI Tahan Beban 150kg</span>
+</div>
+<div class="flex items-center justify-between text-[11px] text-surface-container-highest">
+<span class="flex items-center gap-1 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">air</span> Sirkulasi Sirkular
+          </span>
+<span class="text-secondary-fixed font-bold">Ventilasi Silang Bebas Asap</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Spesifikasi Material & Garansi SNI Section -->
+<div class="px-gutter-sm pt-space-lg flex flex-col gap-space-sm" id="spesifikasi">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Standar Kualitas</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Spesifikasi Fisik Teruji</h3>
+</div>
+<span class="material-symbols-outlined text-primary text-[28px]">verified</span>
+</div>
+<!-- Specification Cards Grid -->
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1: Pondasi & Struktur Dinding -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">brick</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Pondasi Hebel Mandiri</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px]">SNI 03-6861</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Dinding terpisah tanpa membebani dinding pembatas developer. Mencegah retak rambut dan rembesan saat tetangga merenovasi.
+          </p>
+</div>
+</div>
+<!-- Item 2: Atap & Talang Air -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">roofing</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Rangka C75 &amp; Spandek Pasir</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px]">Anti Berisik Hujan</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Dilapisi peredam suara pasir halus dan talang cor beton ganda dengan kemiringan terukur bebas genangan air hujan lebat.
+          </p>
+</div>
+</div>
+<!-- Item 3: Meja Dapur & Sanitasi -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">countertops</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Sink Stainless 304 + Trap Minyak</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px]">Anti Karat &amp; Bau</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Kitchen sink tebal 1.2mm dilengkapi grease trap 3 inci dan instalasi pipa buangan PVC D 3" anti mampet standar perumahan.
+          </p>
+</div>
+</div>
+<!-- Item 4: Finishing & Kebersihan Puing -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex items-start gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[22px]">cleaning_services</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">Pembersihan Puing Tuntas</h4>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[10px]">Siap Pakai 100%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Semua sisa material galian dan adukan semen diangkut bersih menggunakan armada khusus. Rumah siap langsung dihuni.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Real Completed Projects Portfolio in Banten -->
+<div class="px-gutter-sm pt-space-lg flex flex-col gap-space-sm" id="galeri-proyek">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Hasil Lapangan Nyata</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Portofolio Perumahan Banten</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">120+ Unit Jadi</span>
+</div>
+<!-- Gallery Category Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-1">
+<button class="gallery-pill px-3 py-1.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm whitespace-nowrap shadow-sm" onclick="filterGallery('all')">Semua</button>
+<button class="gallery-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap" onclick="filterGallery('l-shape')">Dapur L-Shape</button>
+<button class="gallery-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap" onclick="filterGallery('skylight')">Atap Skylight</button>
+<button class="gallery-pill px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap" onclick="filterGallery('laundry')">Dapur + Laundry</button>
+</div>
+<!-- Portfolio Cards Stack -->
+<div class="flex flex-col gap-space-md">
+<!-- Project 1: Puri Angsana Serang Timur -->
+<div class="project-card l-shape overflow-hidden rounded-xl bg-surface-container-lowest shadow-md flex flex-col">
+<div class="relative w-full h-44 bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="Completed kitchen renovation in Puri Angsana Serang Timur with clean white subway tile backsplash, L-shaped ceramic countertop, stainless steel sink, natural ambient light from top transom window, neat electrical outlets, and newly tiled floor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARlKD7B1JbW0W_wttq8ix6C22thbX0TnluirIARIcqVOo-M5WD-oGz2cue9gYEtFB7T9PwB63B1HHJpf1a3_XffU5uzca61EamIgFrzs7nB7DBRHNNaSjCkBMMKt7bJmCF-vBcDYwMdKiPboVtrd66YIlSkdu9pAKSI1Z0K-XsghrngmdRQPtyuteLd8H2sFxl33p6tpMiFL98HmUpA10hT9sjJRi5J3wVHkYgPDvLvhfN7hDmkmssVw"/>
+<div class="absolute top-2 left-2 flex gap-1">
+<span class="px-2 py-0.5 rounded-md bg-black/60 text-white font-label-sm text-[10px] backdrop-blur-sm">Serang Timur</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] font-bold">4 Hari Selesai</span>
+</div>
+<div class="absolute bottom-2 right-2">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">task_alt</span> Terpasang Rapi Presisi
+            </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Puri Angsana Serang Timur</h4>
+<span class="font-label-sm text-label-sm text-primary font-bold">Tipe 30/60</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pemanfaatan sisa tanah 3.0 × 2.2m. Dapur L-Shape keramik putih kilap, meja kompor tanam cor beton, serta void sirkulasi udara bebas pengap.
+          </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span> Garansi 365 Hari
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-0.5 active:opacity-70">
+              Lihat Detail Spek <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project 2: Bukit Cilegon Asri -->
+<div class="project-card skylight overflow-hidden rounded-xl bg-surface-container-lowest shadow-md flex flex-col">
+<div class="relative w-full h-44 bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="Interior view of compact kitchen with skylight roof mechanism installed at Bukit Cilegon Asri subsidized housing development, showing bright daylight illuminating the granite patterned counter, modern sink, and neatly covered drain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzpyAl363TXPowcWkU3L6DJGnvewuvivYTARE0npe0RCIr9JYswNB5qfhjf2pv0ADm1cAQyvYnlYGgxqN3UihhkZW9G0McT6DXw_KfgEsAJCHcXr5goXXL3Sj3Dh-cOOMcHXm3EHCumemy4h9STHIIcoe_mYTWmONnOvrN-Azc8IuQ045pHWaN5uLnk-GT0V1Be4NEvxre2CWx1YXm2I_DXTn46kH8oWmeG5zJ36e7y_LG9JRXmYQcfQ"/>
+<div class="absolute top-2 left-2 flex gap-1">
+<span class="px-2 py-0.5 rounded-md bg-black/60 text-white font-label-sm text-[10px] backdrop-blur-sm">Cilegon Barat</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] font-bold">5 Hari Selesai</span>
+</div>
+<div class="absolute bottom-2 right-2">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">task_alt</span> Terpasang Rapi Presisi
+            </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Bukit Cilegon Asri (BCA)</h4>
+<span class="font-label-sm text-label-sm text-primary font-bold">Tipe 36/60</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pemanfaatan sisa tanah 3.0 × 1.8m. Dapur minimalis compact dengan skylight atap polycarbonate transparan dan instalasi zink 304 anti karat.
+          </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span> Garansi 365 Hari
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-0.5 active:opacity-70">
+              Lihat Detail Spek <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Project 3: Taman Krakatau Kramatwatu -->
+<div class="project-card laundry overflow-hidden rounded-xl bg-surface-container-lowest shadow-md flex flex-col">
+<div class="relative w-full h-44 bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="Bright modern dual-function back extension for kitchen and compact laundry area in Taman Krakatau Kramatwatu, showing washing machine tap, drain outlet, custom ceramic wash table, ventilated louver window, and spotless clean finish." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_wVw4Sn476MFuyNG4SzuCTs7FYNbzB8_y7_bllHwvqDNJ646INbuValqIIEvkGmiywZ0WcxLsuPjF3qrsUoCuGZhOC3U2xfkZHcgIEu840_GWrLYjaXDgqGO1xLVFX5ErKcsFnknWy077j9dJLs_wh_9RrWAeKMbOkixUL01kMZgzkmbelpleCkGCZWEKk2hp2LnbMcaT4XVqVPY7MbCgQUyKjd0vjmGcIl1n7vvaH33ZMmU4VN47cA"/>
+<div class="absolute top-2 left-2 flex gap-1">
+<span class="px-2 py-0.5 rounded-md bg-black/60 text-white font-label-sm text-[10px] backdrop-blur-sm">Kramatwatu</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary-fixed text-on-secondary-fixed font-label-sm text-[10px] font-bold">6 Hari Selesai</span>
+</div>
+<div class="absolute bottom-2 right-2">
+<span class="px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">task_alt</span> Terpasang Rapi Presisi
+            </span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Taman Krakatau Kramatwatu</h4>
+<span class="font-label-sm text-label-sm text-primary font-bold">Tipe 36/60</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pemanfaatan sisa tanah 3.2 × 2.5m. Konsep dual-zone: Dapur masak basah berdampingan dengan space mesin cuci front-loading + keran cuci piring ganda.
+          </p>
+<div class="flex items-center justify-between pt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">verified_user</span> Garansi 365 Hari
+            </span>
+<button class="font-label-sm text-label-sm text-primary font-bold flex items-center gap-0.5 active:opacity-70">
+              Lihat Detail Spek <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Homeowner Testimonials Section -->
+<div class="px-gutter-sm pt-space-lg flex flex-col gap-space-sm" id="ulasan-warga">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Kepuasan Warga FLPP</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Ulasan Penghuni Nyata</h3>
+</div>
+<div class="flex items-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="font-label-lg text-label-lg font-bold ml-1">4.9/5.0</span>
+</div>
+</div>
+<!-- Testimonial Scroller / Cards -->
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-md">
+              BW
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Bpk. Wahyudi &amp; Istri</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Puri Angsana Serang Timur • Blok D12</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-label-sm text-[10px] font-bold">Terverifikasi</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic leading-relaxed">
+          “Alhamdulillah, pengerjaan cuma 4 hari dan tukangnya sangat sopan. Atap spandek pasirnya pas hujan deras semalam tidak berisik sama sekali dan talang cornya rapi anti bocor.”
+        </p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-bold text-label-md">
+              IR
+            </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">Ibu Ratna Dewi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bukit Cilegon Asri • Blok C3</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-primary font-label-sm text-[10px] font-bold">Terverifikasi</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic leading-relaxed">
+          “Sangat terbantu ada simulasi 3D sebelum pasang, jadi tahu persis sirkulasi udaranya. Tidak ada biaya tambahan di luar kesepakatan dan puing-puing bekas bobok langsung diangkut bersih.”
+        </p>
+</div>
+</div>
+</div>
+<!-- Free Survey & CAD Blueprint Schedule Banner -->
+<div class="px-gutter-sm pt-space-lg">
+<div class="p-space-lg rounded-2xl bg-gradient-to-br from-primary-container to-primary text-on-primary shadow-lg flex flex-col gap-space-sm relative overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-36 h-36 bg-surface-container-lowest/10 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-sm text-on-primary font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">straighten</span> Survey Laser Presisi
+        </span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-bold">100% Gratis</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-primary">
+        Ingin Ukur Sisa Tanah Dapur Anda Minggu Ini?
+      </h3>
+<p class="font-body-sm text-body-sm text-on-primary/90 leading-relaxed">
+        Tim teknis CariRumah siap datang langsung dengan alat ukur digital laser, membuatkan denah 3D AutoCAD di tempat, dan memberikan rekomendasi sirkulasi udara terbaik untuk rumah Anda.
+      </p>
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-bold text-[10px] shadow-sm">SK</div>
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-[10px] shadow-sm">CL</div>
+<div class="w-7 h-7 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-bold text-[10px] shadow-sm">SR</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-primary/90">Slot survey area Serang &amp; Cilegon tersedia</span>
+</div>
+</div>
+</div>
+<!-- FAQ Accordion Snippet -->
+<div class="px-gutter-sm pt-space-lg pb-space-md flex flex-col gap-space-xs">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Pertanyaan Umum Warga</h4>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">Apakah dinding pembatas tetangga aman?</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Sangat aman. Kami menggunakan sistem pondasi dan pasangan bata hebel mandiri tanpa menumpu pada dinding developer.
+      </p>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col gap-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">Berapa lama proses pembuatan dapur?</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Standar pengerjaan adalah 5 hingga 7 hari kerja tergantung opsi tambahan bukaan skylight atau laundry zone.
+      </p>
+</div>
+</div>
+<!-- Sticky Thumb-Accessible Bottom Consultation Bar -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-surface-container-lowest/95 backdrop-blur-xl p-gutter-sm pb-safe shadow-[0_-4px_20px_rgba(0,0,0,0.08)] flex items-center justify-between gap-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface">Layanan Resmi FLPP</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">Bebas Biaya Survey &amp; Gambar 3D</span>
+</div>
+<a class="px-5 py-3 rounded-xl bg-[#25D366] text-white font-label-lg text-label-lg flex items-center gap-2 font-bold shadow-md hover:bg-[#20ba59] active:scale-95 transition-all flex-shrink-0" href="https://wa.me/6281234567890?text=Halo%20Tim%20CariRumah,%20saya%20ingin%20konsultasi%20renovasi%20dapur%20belakang%20rumah%20subsidi%20FLPP" rel="noopener noreferrer" target="_blank">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.025 3.312l-.669 2.441 2.51-.658c1.004.57 2.095.871 2.902.871 3.182 0 5.768-2.587 5.769-5.766.001-3.182-2.585-5.766-5.769-5.766zm3.392 8.232c-.144.405-.837.774-1.17.824-.312.045-.694.074-2.228-.559-1.849-.762-3.031-2.64-3.125-2.763-.09-.122-.748-.996-.748-1.9 0-.906.474-1.35.644-1.534.17-.184.372-.23.496-.23.125 0 .25.002.359.007.114.005.267-.043.417.318.157.378.536 1.309.584 1.406.048.098.08.213.016.34-.064.128-.096.208-.19.32-.095.112-.2.25-.286.336-.096.096-.197.201-.085.393.112.193.498.822 1.069 1.33.736.655 1.356.858 1.549.954.193.096.305.08.418-.048.113-.129.48-.561.609-.754.128-.192.257-.16.433-.096.177.064 1.123.53 1.316.626.193.097.321.144.369.225.048.08.048.465-.096.87zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.435 5.176L2 22l4.981-1.307C8.423 21.523 10.15 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"></path>
+</svg>
+      Chat Tim Dapur WA
+    </a>
+</div>
+</div>
+<script>
+  function switchCadModel(modelType) {
+    const titleEl = document.getElementById('cad-model-title');
+    const counterEl = document.getElementById('cad-countertop');
+    const tabs = document.querySelectorAll('.cad-tab-btn');
+    
+    tabs.forEach(tab => {
+      tab.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+      tab.classList.add('text-on-surface-variant');
+    });
+
+    const activeBtn = document.getElementById('cad-btn-' + modelType);
+    if (activeBtn) {
+      activeBtn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      activeBtn.classList.remove('text-on-surface-variant');
+    }
+
+    if (modelType === 'l-shape') {
+      titleEl.innerText = 'Tipe Standar: L-Shape Keramik Glazed';
+      if (counterEl) counterEl.setAttribute('transform', 'translate(0, 0) scale(1)');
+    } else if (modelType === 'skylight') {
+      titleEl.innerText = 'Tipe Sirkulasi: Atap Skylight Transparan';
+      if (counterEl) counterEl.setAttribute('transform', 'translate(10, -5) scale(0.95)');
+    } else if (modelType === 'laundry') {
+      titleEl.innerText = 'Tipe Dual-Zone: Dapur + Space Mesin Cuci';
+      if (counterEl) counterEl.setAttribute('transform', 'translate(-10, 5) scale(1.05)');
+    }
+  }
+
+  function filterGallery(category) {
+    const pills = document.querySelectorAll('.gallery-pill');
+    pills.forEach(p => {
+      p.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+      p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+    });
+
+    if (event && event.currentTarget) {
+      event.currentTarget.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      event.currentTarget.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+    }
+
+    const cards = document.querySelectorAll('.project-card');
+    cards.forEach(card => {
+      if (category === 'all' || card.classList.contains(category)) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script></main></body></html>

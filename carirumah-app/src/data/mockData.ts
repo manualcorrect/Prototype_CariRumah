@@ -19,6 +19,7 @@ export interface Agent {
 
 export interface SubsidyHouse {
   id: string;
+  slug?: string;
   title: string;
   developer: string;
   location: string;
@@ -115,7 +116,27 @@ export const AGENTS_DATA: Agent[] = [
 
 export const SUBSIDY_HOUSES: SubsidyHouse[] = [
   {
+    id: "gpk",
+    slug: "gpk",
+    title: "Grand Pesona Kramatwatu (GPK)",
+    developer: "PT Pesona Banten Propertindo",
+    location: "Kramatwatu, Kab. Serang",
+    kecamatan: "Kramatwatu",
+    kabupaten: "Kabupaten Serang",
+    installment: "Rp 1.050.000 / bln",
+    price: "Rp 166.000.000",
+    type: "Tipe 36/60 (Gaya Paramount Land)",
+    landArea: 60,
+    buildingArea: 36,
+    bedrooms: 2,
+    bathrooms: 1,
+    imageUrl: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&auto=format&fit=crop&q=80",
+    tags: ["Gaya Paramount Land", "Plafon 3.6m", "Double Dinding"],
+    featured: true
+  },
+  {
     id: "sub-1",
+    slug: "griya-sutera-kramatwatu",
     title: "Griya Sutera Kramatwatu Tahap 2",
     developer: "PT Banten Graha Pratama",
     location: "Kramatwatu, Kab. Serang",
@@ -134,6 +155,7 @@ export const SUBSIDY_HOUSES: SubsidyHouse[] = [
   },
   {
     id: "sub-2",
+    slug: "pesona-ciruas-hills",
     title: "Pesona Ciruas Hills Modern",
     developer: "PT Cipta Sarana Banten",
     location: "Ciruas, Kab. Serang",
@@ -152,6 +174,7 @@ export const SUBSIDY_HOUSES: SubsidyHouse[] = [
   },
   {
     id: "sub-3",
+    slug: "grand-kibin-harmoni",
     title: "Grand Kibin Harmoni Cluster",
     developer: "PT Sinar Kibin Asri",
     location: "Kibin, Kab. Serang",
@@ -170,6 +193,7 @@ export const SUBSIDY_HOUSES: SubsidyHouse[] = [
   },
   {
     id: "sub-4",
+    slug: "cilegon-city-green",
     title: "Cilegon City Green Residence",
     developer: "PT Cilegon Properti Utama",
     location: "Cibeber, Kota Cilegon",

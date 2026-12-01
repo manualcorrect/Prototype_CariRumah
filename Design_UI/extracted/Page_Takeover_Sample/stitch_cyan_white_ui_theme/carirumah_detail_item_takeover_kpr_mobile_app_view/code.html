@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error": "#ba1a1a", "on-secondary-container": "#645a7d", "on-tertiary": "#ffffff", "primary-fixed": "#e9ddff", "surface": "#fdf7ff", "on-primary": "#ffffff", "primary": "#4f378a", "on-surface": "#1d1b20", "primary-fixed-dim": "#cfbcff", "on-secondary-fixed": "#1f1635", "on-primary-fixed": "#22005d", "outline": "#7a7582", "inverse-on-surface": "#f5eff7", "error-container": "#ffdad6", "surface-bright": "#fdf7ff", "on-primary-container": "#e0d2ff", "on-secondary": "#ffffff", "surface-container-low": "#f8f2fa", "on-surface-variant": "#494551", "tertiary": "#765b00", "on-secondary-fixed-variant": "#4b4263", "on-primary-fixed-variant": "#4f378a", "outline-variant": "#cbc4d2", "secondary-fixed": "#e9ddff", "on-error": "#ffffff", "on-tertiary-container": "#503d00", "surface-container-highest": "#e6e0e9", "tertiary-fixed-dim": "#e7c365", "on-tertiary-fixed-variant": "#594400", "tertiary-container": "#c9a74d", "inverse-primary": "#cfbcff", "inverse-surface": "#322f35", "background": "#fdf7ff", "tertiary-fixed": "#ffdf93", "secondary-container": "#e1d4fd", "surface-container": "#f2ecf4", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#cdc0e9", "primary-container": "#6750a4", "on-tertiary-fixed": "#241a00", "secondary": "#63597c", "surface-tint": "#6750a4", "on-background": "#1d1b20", "surface-variant": "#e6e0e9", "surface-dim": "#ded8e0", "on-error-container": "#93000a", "surface-container-high": "#ece6ee" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "margin-sm": "1rem", "space-lg": "1.5rem", "space-xl": "2.5rem", "gutter-sm": "1rem", "gutter": "1.5rem", "margin": "2rem", "space-md": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "currency-stat": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "headline-md": ["22px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-xl-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "currency-stat": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "800" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-xl": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-sm": ["18px", { "lineHeight": "26px", "fontWeight": "600" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-sm flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="Kembali" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[18px]">assured_workload</span></div><h1 class="font-headline-sm text-headline-sm text-on-surface line-clamp-1">Detail Item Takeover Mobile</h1></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full">
+<!-- Interactive Visual Gallery Carousel -->
+<div class="relative w-full aspect-[4/3] bg-surface-container-high overflow-hidden select-none" id="galleryContainer">
+<div class="flex h-full w-full transition-transform duration-300 ease-out" id="galleryTrack">
+<div class="min-w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="Tampak depan rumah minimalis modern tipe 36/60 di Puri Angsana Serang Timur, dinding cat putih bersih dengan aksen abu-abu dan ungu lembut, kanopi baja ringan rapi dengan atap spandek berpasir, carport rabat beton bersih, jalan depan paving block lebar 6.5 meter, suasana perumahan asri, cahaya pagi tropis cerah berkualitas tinggi." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwpAlEyf-T0V7Pnv0tMIEjb9bvIiRBR1Dk8SkUYcA0Z69VmNFHM7HNNxYddLgC6OylHFlMdok3JSVjm_Rv-UD4-KnteHcccVSzmVUD49J2F_ZUOCY-02ZvzLWZlScAmxdbdjeQmhzqtQMhA8sv3--4wPqpR5n_gX5RmUlnjueTQUuz0Oj0sKjEMlt_8kP_YJdM8kYXJtVNfNRoJo_zPQSYRcNWa89CnzcJzJM-ZIPsZu0y5MMNHnorKg"/>
+</div>
+<div class="min-w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="Interior ruang tamu rumah tipe 36 minimalis tertata rapi, sofa dua dudukan warna krem hangat, lantai keramik putih mengkilap, dinding bersih pencahayaan alami jendela depan, ventilasi udara bagus, nuansa hunian nyaman siap pakai." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSlOBIuEKsFS6z-_2Fe8YYuMA1cAm68EAocko9pXG2qw5TQN0lYfjgDc2XQkAwJX9AYUmRBf9BIs6D6hZsojIViiW-1FMxoT0PPWEiEi0ulP0T454E1tvPyyhcSiJ19pqBQbtJnytFkY_gaOwizwRmjxNH4_3kkrpBbOlGi4ns9OXw2B7FPWLxd_S6FZGZfLb8AWCvtbBBBCAlTagY3Sl0lrQFtziNe3b1OS28pJHT5odPJiCKnBFJbg"/>
+</div>
+<div class="min-w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="Area dapur belakang rumah subsidi yang sudah direnovasi tertutup rapi, meja kompor cor keramik hitam elegan, wastafel cuci piring stainless, dinding keramik backsplash motif subway tile putih, toren air dan pipa instalasi rapi." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP7T-K-LI5_Q_HVZxtmLsoq3RCD1DD0tuSy2dsYiyc0EetYqoq5Jdqcb7Fp0hXMdTgJ4j0ucctHzWb-4DWbDzAe40jZSgSVCBaHbynX9yNBSPP99Thll8vZfFCr_dVlaXbSJlS4TytlUkR6Z8a7MDLqSkJk3AKi1YiW2C_dQE3c0RQvku_3eMemiF8b0SwvqpDBibsAnBdIRBP4wKJmgwqsSk_TsYEXYAziw7xvqw7-xWOqmc1hyTlig"/>
+</div>
+<div class="min-w-full h-full relative">
+<img class="w-full h-full object-cover" data-alt="Kamar tidur utama rapi dengan tempat tidur minimalis, jendela menghadap teras depan yang memberi cahaya melimpah, dinding bersih nuansa terang, gorden netral estetis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOJWIfDhYHU6L1B5Ifj8G5EBoVTs7p3qFwNa1SrNAn8jmHEQHa2y3GSlcPEabnPUMkSJnJ87DkeXGuxqzdC9PTBTYwEqW6CMXkDJtV98qVDLTLSeXx-upM8tIWJjnkQB5PmCy3fwte-5MSGfQxMJUEib1ckioiY03W9f6JcAZPdpIErJv5DtW7fjnYyPODy6vbZ_Dimwt7DvQ0NuCMYCxSWxVeIUBqgVLDqih7G4LmCCMq7oiL72jZZA"/>
+</div>
+</div>
+<!-- Scrim & Top Badges Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-on-surface/40 pointer-events-none"></div>
+<div class="absolute top-space-md left-space-md right-space-md flex items-center justify-between pointer-events-auto">
+<div class="flex flex-wrap gap-1.5 items-center">
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm tracking-wide shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+          Unit Siap Huni
+        </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 text-primary font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">gavel</span>
+          Akta PPAT Resmi
+        </span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-inverse-surface/80 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-sm" id="photoIndex">1 / 12 Foto</span>
+</div>
+<!-- Bottom Actions within Media -->
+<div class="absolute bottom-space-md left-space-md right-space-md flex items-end justify-between pointer-events-auto">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-xl shadow-md cursor-pointer active:scale-95 transition-transform" onclick="alert('Membuka Virtual Tur 360° Puri Angsana...')">
+<span class="material-symbols-outlined text-primary text-[18px]">view_in_ar</span>
+<span class="font-label-md text-label-md text-primary font-bold">Tur Virtual 360°</span>
+</div>
+<!-- Mini Gallery Dot Nav -->
+<div class="flex items-center gap-1.5 bg-inverse-surface/60 px-2 py-1 rounded-full backdrop-blur-sm">
+<button class="w-2 h-2 rounded-full bg-surface-container-lowest slide-dot" onclick="changeSlide(0)"></button>
+<button class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50 slide-dot" onclick="changeSlide(1)"></button>
+<button class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50 slide-dot" onclick="changeSlide(2)"></button>
+<button class="w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50 slide-dot" onclick="changeSlide(3)"></button>
+</div>
+</div>
+</div>
+<!-- Primary Property Title & Location Bar -->
+<div class="px-gutter-sm pt-space-md pb-space-sm bg-surface">
+<div class="flex items-center gap-1.5 text-primary mb-1">
+<span class="material-symbols-outlined text-[16px]">lock_reset</span>
+<span class="font-label-sm text-label-sm font-bold tracking-wider uppercase">Takeover KPR FLPP Bebas BI Checking</span>
+</div>
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface">Puri Angsana Serang Timur</h2>
+<div class="flex items-center gap-1 text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">pin_drop</span>
+<p class="font-body-sm text-body-sm line-clamp-1">Blok D2 No. 14, Kalodran, Kasemen, Kota Serang</p>
+</div>
+<!-- Commute Pill Tag -->
+<div class="mt-2.5 flex items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-tertiary">near_me</span>
+        7 Mnt ke Pintu Tol Serang Timur
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-primary">local_hospital</span>
+        5 Mnt RS Hermina
+      </span>
+</div>
+</div>
+<!-- Financial Feature Card (Core Focal Point) -->
+<div class="px-gutter-sm py-space-sm">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-md relative overflow-hidden">
+<!-- Decorative Tint Arc -->
+<div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-primary/5 pointer-events-none"></div>
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Cicilan Bulanan Berjalan</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">Rp 1.050.000</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/bln</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+          Bunga 5% Flat
+        </div>
+</div>
+<!-- Trust Badges Bar -->
+<div class="grid grid-cols-2 gap-2 mt-space-md">
+<div class="bg-surface-container-low p-2.5 rounded-xl flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-bold truncate">Bebas SLIK / BI Check</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant line-clamp-1 leading-tight">Tanpa tolak bank</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-xl flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[16px]">handshake</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface font-bold truncate">DP / Pengganti Ringan</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant line-clamp-1 leading-tight">Musyawarah di Notaris</span>
+</div>
+</div>
+</div>
+<!-- Financial Savings Comparison Ledger -->
+<div class="mt-space-md pt-space-sm bg-surface-container rounded-xl p-3 flex flex-col gap-2">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>KPR Komersial Bank Umum:</span>
+<span class="line-through text-outline">Rp 3.200.000 /bln</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md text-on-surface font-bold">
+<span class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">savings</span>
+            Estimasi Hemat Cicilan:
+          </span>
+<span class="text-tertiary font-extrabold">Hemat Rp 2.150.000 /bln</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-relaxed">
+          *Bunga subsidi FLPP pemerintah terkunci flat 5% hingga lunas tanpa risiko lonjakan bunga floating tahunan.
+        </p>
+</div>
+</div>
+</div>
+<!-- Quick Home Specs Strip -->
+<div class="px-gutter-sm py-space-sm">
+<div class="grid grid-cols-4 gap-2 bg-surface-container-lowest p-3 rounded-2xl shadow-sm text-center">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kamar</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">2 KT</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">bathtub</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Toilet</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">1 KM</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">aspect_ratio</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Luas</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">36/60 m²</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 rounded-xl bg-surface-container flex items-center justify-center text-primary mb-1">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Listrik</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">1.300 VA</span>
+</div>
+</div>
+</div>
+<!-- Siap Huni Renovasi Perks (Hemat Puluhan Juta) -->
+<div class="px-gutter-sm py-space-sm">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">construction</span>
+          Sudah Siap Huni (Renovasi Rapi)
+        </h3>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Hemat ± Rp 45 Jt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+        Tidak perlu keluar modal renovasi awal seperti unit standar developer. Langsung angkat koper masuk rumah!
+      </p>
+<div class="space-y-3">
+<div class="flex items-start gap-3 p-2.5 rounded-xl bg-surface-container-low">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">soup_kitchen</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface block">Dapur Belakang Tertutup Penuh</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Dinding hebel plester aci, meja cor keramik, wastafel cuci piring &amp; sirkulasi atap buka-tutup.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-xl bg-surface-container-low">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">garage</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface block">Kanopi Carport Baja Ringan &amp; Lantai Rabat</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Mobil keluarga terlindung dari hujan/panas tanpa perlu biaya tukang tambahan.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-xl bg-surface-container-low">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface block">Sumur Bor Dalam + Mesin Jetpump &amp; Toren 500L</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Air jernih tidak berbau dan mengalir lancar dengan cadangan penampungan toren atas.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 p-2.5 rounded-xl bg-surface-container-low">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">alt_route</span>
+</div>
+<div class="flex-1 min-w-0">
+<span class="font-label-md text-label-md font-bold text-on-surface block">Akses Jalan Kompleks Paving 6.5 Meter</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Dua mobil leluasa berpapasan, bebas banjir, dekat pos sekuriti gerbang depan.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Legality & Notary Step Framework -->
+<div class="px-gutter-sm py-space-sm">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-[22px]">policy</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Jaminan Legalitas PPAT Resmi</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+        Takeover KPR legal 100% diproses langsung di hadapan Notaris Rekanan Resmi Bank BTN untuk keamanan dana &amp; sertifikat.
+      </p>
+<div class="relative pl-6 space-y-5 before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-surface-container-highest">
+<div class="relative">
+<div class="absolute -left-[29px] top-0.5 w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">1</div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Akta Notaris PPAT (PJB &amp; Surat Kuasa)</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Penandatanganan Akta Perjanjian Pengikatan Jual Beli (PJB), Surat Kuasa Menempati, dan Surat Kuasa Menjual/Melunasi.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[29px] top-0.5 w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">2</div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Serah Terima Berkas Asli &amp; Kunci</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Penyerahan buku tabungan KPR, kartu debit autodebet, salinan PK (Perjanjian Kredit) awal, IMB, dan serah terima kunci rumah.</p>
+</div>
+<div class="relative">
+<div class="absolute -left-[29px] top-0.5 w-5 h-5 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">3</div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Pengambilan Sertifikat SHM di Bank</h4>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Saat cicilan lunas kelak, Anda berhak mengambil langsung Asli Sertifikat SHM di Bank BTN bermodalkan Akta Kuasa Pengambilan Notaris.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Dedicated Legal & Mortgage Specialist Profile -->
+<div class="px-gutter-sm py-space-sm">
+<div class="bg-surface-container-low rounded-2xl p-space-md shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-14 h-14 rounded-full overflow-hidden shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Foto profesional ramah Bpk. Randy Hendrawan, konsultan legalitas properti dan KPR takeover terpercaya, pria Indonesia usia 30-an berkemeja rapi dengan pin resmi proptech, latar belakang kantor perbankan yang terang bersahabat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpns-m7evQlXu_wYos2HmVBZQAR8eshbtEAia2ak32nhOs--XoKXuauRjirPrKYow4F1PCrcGbwwaiZ8z40ljV9-XNvhEE6goB7UTrnwiIUUL2fXYXF3UmueVEYpo2d53vRAeLsiPvG2OWZws5XH3OhIfjg-vpBsj6NRy9qQAy_b2d7FNMWyZwxfuNusykRaCNml2O26QJ6rZ_SCIPr2YYzoWCK2nDuLn72uAAP9KlHO_c5JNkrlPWug"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface truncate">Bpk. Randy Hendrawan</h4>
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Spesialis Takeover &amp; Pendamping Notaris PPAT</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center text-tertiary font-label-sm text-[11px] font-bold">
+<span class="material-symbols-outlined text-[14px] mr-0.5" style="font-variation-settings: 'FILL' 1;">star</span>
+              5.0 (48 Transaksi Sukses)
+            </span>
+</div>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs flex items-center justify-between text-on-surface-variant font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">schedule</span>
+          Respon Rata-rata 5 Menit
+        </span>
+<span class="text-primary font-bold">Konsultasi Pendampingan 100% Gratis</span>
+</div>
+</div>
+</div>
+<!-- Interactive FAQ Accordion for Reassurance -->
+<div class="px-gutter-sm py-space-sm mb-space-md">
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb- space-sm">Pertanyaan Calon Pembeli</h3>
+<div class="space-y-2 mt-3">
+<!-- FAQ 1 -->
+<div class="bg-surface-container-low rounded-xl p-3 cursor-pointer" onclick="toggleFaq('faq1')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Apakah nama di sertifikat bisa dibalik nama?</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] transition-transform duration-200" id="icon-faq1">expand_more</span>
+</div>
+<div class="hidden mt-2 font-body-sm text-[12px] text-on-surface-variant leading-relaxed" id="faq1">
+            Bisa. Ketika KPR telah selesai/dilunasi di bank, Anda langsung memproses AJB (Akta Jual Beli) dan balik nama sertifikat ke nama Anda menggunakan Akta Kuasa Menjual Notaris yang sudah dipegang sejak awal.
+          </div>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-surface-container-low rounded-xl p-3 cursor-pointer" onclick="toggleFaq('faq2')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Kapan kunci dan rumah bisa langsung ditempati?</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] transition-transform duration-200" id="icon-faq2">expand_more</span>
+</div>
+<div class="hidden mt-2 font-body-sm text-[12px] text-on-surface-variant leading-relaxed" id="faq2">
+            Tepat pada hari penandatanganan akta di kantor Notaris PPAT selesai. Serah terima kunci fisik dilakukan bersamaan dengan penyerahan buku tabungan angsuran.
+          </div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-surface-container-low rounded-xl p-3 cursor-pointer" onclick="toggleFaq('faq3')">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface">Bagaimana cara membayar cicilan tiap bulan?</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] transition-transform duration-200" id="icon-faq3">expand_more</span>
+</div>
+<div class="hidden mt-2 font-body-sm text-[12px] text-on-surface-variant leading-relaxed" id="faq3">
+            Sangat mudah. Anda cukup mentransfer nominal Rp 1.050.000 ke nomor rekening tabungan autodebet KPR BTN unit tersebut via m-Banking BCA/Mandiri/BRI/lainnya setiap sebelum tanggal jatuh tempo.
+          </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro Sticky Action Floating Mobile Card (Above Shell Footer) -->
+<div class="sticky bottom-2 px-gutter-sm z-40">
+<div class="bg-surface-container-lowest/95 backdrop-blur-xl rounded-2xl p-3 shadow-xl flex items-center justify-between gap-3">
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase font-bold tracking-wider">Cicilan Berjalan</span>
+<span class="font-currency-stat text-currency-stat text-primary font-bold truncate">Rp 1,05 Jt<span class="font-label-sm text-[11px] text-on-surface-variant font-normal">/bln</span></span>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="h-11 px-3 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-bold transition-all active:scale-95 flex items-center gap-1" onclick="scheduleSurveyModal()">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+          Survei
+        </button>
+<a class="h-11 px-4 rounded-xl bg-[#128C7E] hover:bg-[#075E54] text-white font-label-md text-label-md font-bold transition-all active:scale-95 shadow-sm flex items-center gap-1.5" href="https://wa.me/628123456789?text=Halo%20Bpk%20Randy,%20saya%20tertarik%20takeover%20KPR%20Puri%20Angsana%20Serang%20Timur%20Rp%201.050.000/bln.%20Mohon%20info%20jadwal%20dan%20notarisnya." rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+          Ajukan via WA
+        </a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let currentSlide = 0;
+  const track = document.getElementById('galleryTrack');
+  const dots = document.querySelectorAll('.slide-dot');
+  const photoIndex = document.getElementById('photoIndex');
+
+  function changeSlide(index) {
+    currentSlide = index;
+    if (track) {
+      track.style.transform = `translateX(-${index * 100}%)`;
+    }
+    dots.forEach((dot, idx) => {
+      if (idx === index) {
+        dot.className = 'w-2 h-2 rounded-full bg-surface-container-lowest slide-dot';
+      } else {
+        dot.className = 'w-1.5 h-1.5 rounded-full bg-surface-container-lowest/50 slide-dot';
+      }
+    });
+    if (photoIndex) {
+      photoIndex.textContent = `${index + 1} / 12 Foto`;
+    }
+  }
+
+  function toggleFaq(id) {
+    const el = document.getElementById(id);
+    const icon = document.getElementById('icon-' + id);
+    if (!el || !icon) return;
+    const isHidden = el.classList.contains('hidden');
+    if (isHidden) {
+      el.classList.remove('hidden');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      el.classList.add('hidden');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  function scheduleSurveyModal() {
+    const date = prompt("Masukkan tanggal rencana survei lokasi Puri Angsana (contoh: Sabtu besok jam 10 pagi):", "Sabtu jam 10:00 WIB");
+    if (date) {
+      const waUrl = "https://wa.me/628123456789?text=" + encodeURIComponent("Halo Bpk Randy, saya ingin menjadwalkan survei unit Puri Angsana Serang Timur pada: " + date);
+      window.open(waUrl, '_blank');
+    }
+  }
+</script></main><footer class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(0,0,0,0.06)]"><div class="h-20 px-gutter-sm flex items-center justify-between gap-space-sm"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Konsultasi Legal &amp; KPR</span><span class="font-label-lg text-label-lg text-primary font-bold">Gratis Tanpa Biaya</span></div><a class="h-12 px-space-md rounded-xl bg-[#128C7E] hover:bg-[#075E54] text-white flex items-center gap-space-xs font-label-lg text-label-lg shadow-sm transition-all active:scale-95" href="https://wa.me/628123456789?text=Halo%20CariRumah%20Banten,%20saya%20ingin%20konsultasi%20KPR%20Takeover" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span><span class="">WhatsApp Ahli</span></a></div></footer>
+</body></html>

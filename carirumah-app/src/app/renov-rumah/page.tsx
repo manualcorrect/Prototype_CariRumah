@@ -146,10 +146,36 @@ export default function RenovRumahCatalogPage() {
                       </div>
                     </div>
 
-                    <div className="pt-4 flex items-center justify-between">
-                      <span className="text-[11px] font-bold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md">
-                        Garansi SNI
-                      </span>
+                    <div className="pt-4 flex items-center justify-between gap-2">
+                      {s.id === 'renov-dapur' ? (
+                        <Link
+                          href="/renov-rumah/dapur"
+                          className="text-xs font-bold text-cyan-700 hover:text-cyan-900 inline-flex items-center gap-1"
+                        >
+                          <span>Simulasi 3D</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      ) : s.id === 'renov-kanopi' ? (
+                        <Link
+                          href="/renov-rumah/kanopi"
+                          className="text-xs font-bold text-cyan-700 hover:text-cyan-900 inline-flex items-center gap-1"
+                        >
+                          <span>Simulasi 3D</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      ) : s.id === 'renov-interior' ? (
+                        <Link
+                          href="/renov-rumah/interior-minimalis"
+                          className="text-xs font-bold text-cyan-700 hover:text-cyan-900 inline-flex items-center gap-1"
+                        >
+                          <span>Detail Paket</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      ) : (
+                        <span className="text-[11px] font-bold text-teal-700 bg-teal-50 px-2 py-0.5 rounded-md">
+                          Garansi SNI
+                        </span>
+                      )}
 
                       <a
                         href={`${WA_GLOBAL_LINK}?text=Halo%20Tim%20RenovRumah,%20saya%20tertarik%20konsultasi%20layanan%20${encodeURIComponent(s.title)}`}

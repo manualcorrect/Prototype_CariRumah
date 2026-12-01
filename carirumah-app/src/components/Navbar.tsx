@@ -366,31 +366,39 @@ export default function Navbar() {
                     </div>
 
                     <div className="grid grid-cols-2 gap-3">
-                      {RENOV_SERVICES.map((s) => (
-                        <Link
-                          key={s.id}
-                          href={s.id === 'renov-interior' ? '/renov-rumah/interior-minimalis' : '/renov-rumah'}
-                          onClick={() => setRenovDropdownOpen(false)}
-                          className="flex items-start gap-3 p-3 rounded-2xl border border-slate-100 hover:border-cyan-300 hover:bg-cyan-50/40 transition-all group cursor-pointer"
-                        >
-                          <div className="w-9 h-9 rounded-xl bg-cyan-100/80 text-cyan-700 flex items-center justify-center font-bold text-xs shrink-0 group-hover:bg-cyan-600 group-hover:text-white transition-all">
-                            {s.title[0]}
-                          </div>
-                          <div className="min-w-0 flex-1">
-                            <div className="flex items-center justify-between gap-1">
-                              <span className="text-xs font-bold text-slate-900 group-hover:text-cyan-700">
-                                {s.title}
-                              </span>
-                              <span className="text-[10px] font-bold text-cyan-700 bg-cyan-50 px-1.5 py-0.5 rounded">
-                                {s.startPrice}
-                              </span>
+                      {RENOV_SERVICES.map((s) => {
+                        const targetHref = 
+                          s.id === 'renov-interior' ? '/renov-rumah/interior-minimalis' :
+                          s.id === 'renov-dapur' ? '/renov-rumah/dapur' :
+                          s.id === 'renov-kanopi' ? '/renov-rumah/kanopi' :
+                          '/renov-rumah';
+
+                        return (
+                          <Link
+                            key={s.id}
+                            href={targetHref}
+                            onClick={() => setRenovDropdownOpen(false)}
+                            className="flex items-start gap-3 p-3 rounded-2xl border border-slate-100 hover:border-cyan-300 hover:bg-cyan-50/40 transition-all group cursor-pointer"
+                          >
+                            <div className="w-9 h-9 rounded-xl bg-cyan-100/80 text-cyan-700 flex items-center justify-center font-bold text-xs shrink-0 group-hover:bg-cyan-600 group-hover:text-white transition-all">
+                              {s.title[0]}
                             </div>
-                            <p className="text-[11px] text-slate-500 line-clamp-1 mt-0.5">
-                              {s.description}
-                            </p>
-                          </div>
-                        </Link>
-                      ))}
+                            <div className="min-w-0 flex-1">
+                              <div className="flex items-center justify-between gap-1">
+                                <span className="text-xs font-bold text-slate-900 group-hover:text-cyan-700">
+                                  {s.title}
+                                </span>
+                                <span className="text-[10px] font-bold text-cyan-700 bg-cyan-50 px-1.5 py-0.5 rounded">
+                                  {s.startPrice}
+                                </span>
+                              </div>
+                              <p className="text-[11px] text-slate-500 line-clamp-1 mt-0.5">
+                                {s.description}
+                              </p>
+                            </div>
+                          </Link>
+                        );
+                      })}
                     </div>
 
                     <div className="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between">

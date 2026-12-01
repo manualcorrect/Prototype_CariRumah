@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Building2, 
@@ -95,8 +96,11 @@ export default function SubsidyRail() {
                 whileHover={{ y: -6, transition: { duration: 0.2 } }}
                 className="bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-xl hover:border-cyan-300 transition-all flex flex-col group"
               >
-                {/* Image Container */}
-                <div className="relative h-52 w-full overflow-hidden bg-slate-100">
+                {/* Image Container with Link */}
+                <Link 
+                  href={`/rumah-subsidi/${house.slug || house.id}`}
+                  className="block relative h-52 w-full overflow-hidden bg-slate-100 cursor-pointer"
+                >
                   <img
                     src={house.imageUrl}
                     alt={house.title}
@@ -120,7 +124,7 @@ export default function SubsidyRail() {
                     <span className="text-[10px] uppercase font-semibold text-slate-500 block">Harga Subsidi</span>
                     <span className="text-xs sm:text-sm font-extrabold text-slate-900">{house.price}</span>
                   </div>
-                </div>
+                </Link>
 
                 {/* Card Content Body */}
                 <div className="p-5 flex-1 flex flex-col justify-between">
@@ -130,9 +134,11 @@ export default function SubsidyRail() {
                       <span>{house.location}</span>
                     </div>
 
-                    <h3 className="text-base font-bold text-slate-900 group-hover:text-cyan-700 transition-colors line-clamp-1">
-                      {house.title}
-                    </h3>
+                    <Link href={`/rumah-subsidi/${house.slug || house.id}`} className="block group/link">
+                      <h3 className="text-base font-bold text-slate-900 group-hover:text-cyan-700 group-hover/link:underline transition-colors line-clamp-1">
+                        {house.title}
+                      </h3>
+                    </Link>
                     
                     <span className="text-xs text-slate-500 block mb-3 font-medium">
                       Oleh {house.developer}
@@ -155,7 +161,7 @@ export default function SubsidyRail() {
                     </div>
                   </div>
 
-                  {/* Card Footer: Cicilan + WhatsApp Button */}
+                  {/* Card Footer: Cicilan + Detail Link + WhatsApp Button */}
                   <div className="mt-4 pt-3 flex items-center justify-between gap-3">
                     <div>
                       <span className="text-[10px] text-slate-400 uppercase font-semibold block">Estimasi Cicilan Flat</span>
@@ -164,17 +170,27 @@ export default function SubsidyRail() {
                       </span>
                     </div>
 
-                    <motion.a
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      href={`${WA_GLOBAL_LINK}?text=Halo%20CariRumah,%20saya%20tertarik%20dengan%20Rumah%20Subsidi%20${encodeURIComponent(house.title)}%20di%20${encodeURIComponent(house.location)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs hover:shadow transition-all shrink-0"
-                    >
-                      <MessageCircle className="w-3.5 h-3.5" />
-                      <span>Tanya Unit</span>
-                    </motion.a>
+                    <div className="flex items-center gap-2 shrink-0">
+                      <Link
+                        href={`/rumah-subsidi/${house.slug || house.id}`}
+                        className="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-cyan-50 hover:bg-cyan-100 text-cyan-700 hover:text-cyan-800 text-xs font-bold transition-all border border-cyan-200"
+                      >
+                        <span>Detail</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+
+                      <motion.a
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        href={`${WA_GLOBAL_LINK}?text=Halo%20CariRumah,%20saya%20tertarik%20dengan%20Rumah%20Subsidi%20${encodeURIComponent(house.title)}%20di%20${encodeURIComponent(house.location)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs hover:shadow transition-all shrink-0"
+                      >
+                        <MessageCircle className="w-3.5 h-3.5" />
+                        <span>Tanya Unit</span>
+                      </motion.a>
+                    </div>
                   </div>
 
                 </div>

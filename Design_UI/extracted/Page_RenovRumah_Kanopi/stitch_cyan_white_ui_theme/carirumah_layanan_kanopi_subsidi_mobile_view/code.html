@@ -1,0 +1,429 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_stack" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed": "#1f1635", "secondary": "#63597c", "surface-dim": "#ded8e0", "surface-variant": "#e6e0e9", "surface-container-high": "#ece6ee", "on-primary-fixed-variant": "#4f378a", "on-tertiary-container": "#503d00", "inverse-on-surface": "#f5eff7", "on-surface-variant": "#494551", "primary": "#4f378a", "secondary-fixed": "#e9ddff", "tertiary-fixed": "#ffdf93", "primary-container": "#6750a4", "on-background": "#1d1b20", "on-primary-fixed": "#22005d", "on-secondary-container": "#645a7d", "primary-fixed-dim": "#cfbcff", "tertiary-container": "#c9a74d", "surface-container": "#f2ecf4", "error": "#ba1a1a", "primary-fixed": "#e9ddff", "background": "#fdf7ff", "inverse-primary": "#cfbcff", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#594400", "error-container": "#ffdad6", "tertiary-fixed-dim": "#e7c365", "on-error-container": "#93000a", "secondary-container": "#e1d4fd", "on-error": "#ffffff", "outline": "#7a7582", "inverse-surface": "#322f35", "on-primary": "#ffffff", "surface-tint": "#6750a4", "tertiary": "#765b00", "on-tertiary-fixed": "#241a00", "outline-variant": "#cbc4d2", "surface": "#fdf7ff", "surface-bright": "#fdf7ff", "on-primary-container": "#e0d2ff", "secondary-fixed-dim": "#cdc0e9", "on-secondary-fixed-variant": "#4b4263", "on-surface": "#1d1b20", "on-secondary": "#ffffff", "surface-container-low": "#f8f2fa", "surface-container-highest": "#e6e0e9", "surface-container-lowest": "#ffffff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-sm": "1rem", "space-xl": "2.5rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "margin": "2rem", "space-md": "1rem", "margin-sm": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "currency-stat": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", {"lineHeight": "26px", "fontWeight": "400"}], "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "currency-stat": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "800"}], "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}], "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "headline-xl-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "700"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "headline-sm": ["18px", {"lineHeight": "26px", "fontWeight": "600"}], "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "700"}], "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Kembali" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary rounded-full transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface font-semibold truncate max-w-[210px]">Layanan Kanopi Subsidi</h1></div><div class="flex items-center gap-space-xs"><button aria-label="Bagikan Layanan" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">share</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col w-full bg-surface pt-16 pb-28"><div class="flex flex-col w-full pb-8">
+<!-- Value Proposition Trust Badges -->
+<section class="px-gutter-sm pt-space-sm pb-space-xs overflow-x-auto no-scrollbar">
+<div class="flex items-center gap-space-xs whitespace-nowrap min-w-max">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-secondary-container rounded-full text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm">Garansi 1 Tahun</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-secondary-container rounded-full text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">shield</span>
+<span class="font-label-sm text-label-sm">Baja &amp; Hollow SNI</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-tertiary-fixed rounded-full text-on-tertiary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">near_me</span>
+<span class="font-label-sm text-label-sm">Survey Gratis Serang-Cilegon</span>
+</div>
+</div>
+</section>
+<!-- Hero Video Player Section -->
+<section class="relative w-full aspect-[4/3] min-h-[380px] overflow-hidden bg-on-background shadow-md group select-none flex flex-col justify-end">
+  <img class="absolute inset-0 w-full h-full object-cover opacity-90 transition-transform duration-700" alt="Pemasangan kanopi carport rumah subsidi modern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa15AKoODuZNxSYUS1Fv2K-UJBJ0ZhJyhyNEPj3RIB0SlZVu132RlI6JHFiCrrsGUf4NsbVLsjAaIn2dB1YVB_NXCvIAsdJI8iM0NqQHoM5ykmautlTf34_rjbtD0ckv9wafRwXEk-QlvAIVjQQoRLa-J-8XTl2CxQBlqUahLd8_Y7HQ8ksbf14hES3B163TgA7RKMOLKOCrcZblqksyhUEQx4IRfnJBKUPuemBwGYKN3dncH2aRWaUQ">
+  <div class="absolute inset-0 bg-gradient-to-t from-on-background/95 via-on-background/40 to-transparent"></div>
+  
+  <!-- Top floating badges/controls -->
+  <div class="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
+    <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container-lowest/90 backdrop-blur-md rounded-full text-on-surface font-label-sm text-label-sm shadow-sm">
+      <span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+      TIMELAPSE PASANG
+    </span>
+    <button aria-label="Nyalakan Suara" class="w-8 h-8 rounded-full bg-surface-container-lowest/80 text-on-surface flex items-center justify-center backdrop-blur-sm" id="audioToggle">
+      <span class="material-symbols-outlined text-[18px]" id="audioIcon">volume_off</span>
+    </button>
+  </div>
+
+  <!-- Center Play Button Overlay -->
+  <button aria-label="Putar Video Timelapse" class="absolute inset-0 m-auto w-14 h-14 rounded-full bg-primary/90 text-on-primary flex items-center justify-center shadow-lg transition-transform active:scale-90 hover:scale-105 z-10" id="playBtn">
+    <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+  </button>
+
+  <!-- Subtitle & Text Overlay (Lower Left matching style) -->
+  <div class="relative z-10 px-gutter-sm pb-space-md pt-space-lg flex flex-col gap-1.5 max-w-[92%]">
+    <div class="inline-flex items-center gap-1.5 text-primary-fixed-dim">
+      <span class="material-symbols-outlined text-[18px]">roofing</span>
+      <span class="font-label-sm text-label-sm uppercase tracking-wider font-bold">CariRumah RenovSpesialis</span>
+    </div>
+    <div class="bg-on-background/70 backdrop-blur-md p-2.5 rounded-lg border-t-0 shadow-sm">
+      <h2 class="font-headline-sm text-headline-sm text-[#ffffff] font-bold leading-tight">Kanopi Rumah Subsidi Kuat, Adem &amp; Elegan</h2>
+      <p class="font-body-sm text-body-sm text-[#ffffff]/90 mt-1 leading-snug">Potala &amp; carport tipe 36 berkonsep minimalis modern dengan tata ruang presisi standar SNI.</p>
+    </div>
+  </div>
+</section>
+<!-- Interactive AutoCAD 3D Blueprint CAD Viewer -->
+<section class="relative w-full min-h-[75vh] flex flex-col bg-on-secondary-fixed overflow-hidden my-space-md">
+  <!-- Header overlay inside 3D viewer -->
+  <div class="absolute top-0 left-0 right-0 z-20 p-space-sm bg-gradient-to-b from-on-secondary-fixed/90 to-transparent flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-primary-fixed-dim text-[20px]">view_in_ar</span>
+      <span class="font-headline-sm text-[16px] text-primary-fixed font-bold">Desain Rangka AutoCAD 3D</span>
+    </div>
+    <span class="inline-flex items-center gap-1 px-2.5 py-1 bg-primary/80 backdrop-blur-md rounded-full text-on-primary font-label-sm text-label-sm shadow-sm">
+      <span class="material-symbols-outlined text-[14px]">360</span>
+      360° Interactive
+    </span>
+  </div>
+
+  <!-- Model Switcher Floating Pills -->
+  <div class="absolute top-14 left-0 right-0 z-20 px-gutter-sm flex items-center gap-space-xs overflow-x-auto no-scrollbar">
+    <button class="cad-tab active px-3 py-1 rounded-full font-label-sm text-label-sm bg-primary text-on-primary shadow-sm whitespace-nowrap" onclick="switchCadModel('hollow', this)">
+      Hollow Galvanis + Alderon
+    </button>
+    <button class="cad-tab px-3 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-highest/60 backdrop-blur-sm text-surface-bright whitespace-nowrap" onclick="switchCadModel('spandek', this)">
+      Baja Ringan + Spandek
+    </button>
+    <button class="cad-tab px-3 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-highest/60 backdrop-blur-sm text-surface-bright whitespace-nowrap" onclick="switchCadModel('solartuff', this)">
+      SolarTuff Transparan
+    </button>
+  </div>
+
+  <!-- Full-viewport 3D Canvas -->
+  <div class="relative w-full flex-1 min-h-[60vh] flex items-center justify-center touch-pan-y cursor-grab active:cursor-grabbing select-none" id="cadCanvas">
+    <svg class="absolute inset-0 w-full h-full opacity-20 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern height="24" id="cadGridFull" patternUnits="userSpaceOnUse" width="24">
+          <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#cfbcff" stroke-width="0.75"></path>
+        </pattern>
+      </defs>
+      <rect fill="url(#cadGridFull)" height="100%" width="100%"></rect>
+    </svg>
+
+    <!-- Rotating 3D Frame -->
+    <div class="relative w-64 h-52 transition-transform duration-75 flex items-center justify-center" id="cadFrame" style="transform: perspective(600px) rotateX(20deg) rotateY(-18deg);">
+      <svg class="w-full h-full text-secondary-fixed" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 240 180">
+        <polygon class="fill-primary-fixed-dim/20 stroke-secondary-fixed" points="40,65 190,35 210,85 60,115" stroke-width="2"></polygon>
+        <line class="stroke-secondary-fixed/80" stroke-dasharray="3 3" x1="75" x2="95" y1="58" y2="108"></line>
+        <line class="stroke-secondary-fixed/80" x1="115" x2="135" y1="50" y2="100"></line>
+        <line class="stroke-secondary-fixed/80" stroke-dasharray="3 3" x1="155" x2="175" y1="42" y2="92"></line>
+        <line class="stroke-tertiary-fixed-dim" stroke-width="2.5" x1="60" x2="60" y1="115" y2="160"></line>
+        <line class="stroke-tertiary-fixed-dim" stroke-width="2.5" x1="210" x2="210" y1="85" y2="130"></line>
+        <line class="stroke-outline-variant" x1="40" x2="40" y1="65" y2="90"></line>
+        <line class="stroke-outline-variant" x1="190" x2="190" y1="35" y2="60"></line>
+        <circle class="fill-tertiary-fixed-dim stroke-none" cx="60" cy="160" r="3"></circle>
+        <circle class="fill-tertiary-fixed-dim stroke-none" cx="210" cy="130" r="3"></circle>
+      </svg>
+      <div class="absolute -top-1 left-2 px-1.5 py-0.5 bg-surface-container-lowest/90 rounded text-[10px] font-mono text-primary font-bold shadow-sm">Panjang 4.5m</div>
+      <div class="absolute -bottom-2 right-4 px-1.5 py-0.5 bg-surface-container-lowest/90 rounded text-[10px] font-mono text-primary font-bold shadow-sm">Lebar 3.0m</div>
+      <div class="absolute top-1/2 -right-3 px-1.5 py-0.5 bg-tertiary-fixed rounded text-[10px] font-mono text-on-tertiary-fixed font-bold shadow-sm">Kemiringan 8°</div>
+    </div>
+
+    <!-- Compass indicator -->
+    <div class="absolute top-20 right-3 w-8 h-8 rounded-full bg-surface-container-highest/60 backdrop-blur-sm flex items-center justify-center text-primary-fixed-dim">
+      <span class="material-symbols-outlined text-[18px]">navigation</span>
+    </div>
+    <!-- Gesture Hint -->
+    <div class="absolute bottom-20 flex items-center gap-1.5 px-3 py-1 bg-inverse-surface/80 rounded-full text-inverse-on-surface backdrop-blur-md pointer-events-none">
+      <span class="material-symbols-outlined text-[14px] animate-pulse">swipe</span>
+      <span class="font-label-sm text-label-sm">Geser jari untuk putar 360°</span>
+    </div>
+  </div>
+
+  <!-- Floating Semi-Transparent Toggleable Bottom Sheet -->
+  <div class="relative z-30 w-full bg-surface-container-highest/60 backdrop-blur-md px-gutter-sm py-2.5">
+    <button class="w-full flex items-center justify-between text-left text-surface-bright py-1" onclick="toggleCadSpec()">
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-tertiary-fixed text-[20px]">tune</span>
+        <span class="font-label-md text-label-md font-semibold text-[#ffffff]">Lihat Keterangan Teknis &amp; Spek</span>
+      </div>
+      <span class="material-symbols-outlined text-[#ffffff] text-[20px] transition-transform" id="specIcon">expand_less</span>
+    </button>
+    <div class="flex flex-col gap-2 mt-2 pt-2 border-t-0" id="cadSpecDetails">
+      <div class="flex items-center justify-between text-sm py-0.5">
+        <span class="font-body-sm text-body-sm text-surface-variant">Rangka Hollow Utama</span>
+        <span class="font-label-sm text-label-sm text-[#ffffff] font-semibold">40x60 tebal 1.4mm SNI</span>
+      </div>
+      <div class="flex items-center justify-between text-sm py-0.5">
+        <span class="font-body-sm text-body-sm text-surface-variant">Lapisan Anti Karat</span>
+        <span class="font-label-sm text-label-sm text-[#ffffff] font-semibold">Epoxy Primer + Duco</span>
+      </div>
+      <div class="flex items-center justify-between text-sm py-0.5">
+        <span class="font-body-sm text-body-sm text-surface-variant">Peredam Panas</span>
+        <span class="font-label-sm text-label-sm text-[#ffffff] font-semibold">Aluminium Double Foil</span>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Real Project Gallery Cards -->
+<section class="mt-space-lg px-gutter-sm">
+<div class="flex items-center justify-between mb-space-xs">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Galeri Pemasangan Rumah Nyata</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Portfolio kanopi carport terpasang di wilayah Banten</p>
+</div>
+<span class="px-2 py-1 bg-secondary-container text-on-secondary-container rounded-md font-label-sm text-label-sm font-bold">120+ Unit</span>
+</div>
+<!-- Gallery Grid (Compact 2-Column with Rich Details) -->
+<div class="grid grid-cols-2 gap-space-sm mt-space-sm">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full h-28">
+<img class="w-full h-full object-cover" data-alt="Pemasangan kanopi atap alderon warna putih bersih dengan tiang hollow galvanis hitam minimalis di carport perumahan Puri Angsana Serang Banten, rapi dan modern di siang hari." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQIYv4UB_eT2ADClWf4pCULABh2xkegy498jfbkekiRgqLcAN6M2A_qRvNO3AdPOEHlvxFhHVlvVq2Nlv8WUdRAdkc6PR7d4bBjSi0yZz_KI51x_EyJRAkm7F4M5n-26WUuL6n9WbIoc9pYqLN7MtC5RuvkXEaVPDnYO13ucwbnJ-ilZhDZPk2LLgi8WxoCVIaojVHLBeh5lMETu7ruRxtGF3otgE2nQy4jplc7Z758_-oF51JXA85HQ">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-primary text-on-primary font-label-sm text-[10px]">Alderon Double</span>
+</div>
+<div class="p-space-xs flex flex-col flex-1 justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Puri Angsana, Serang</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] block mt-0.5">Tipe 36/60 • 4.5 x 3.0 m</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-tertiary font-bold">Finishing Cat Duco</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full h-28">
+<img class="w-full h-full object-cover" data-alt="Kanopi baja ringan atap spandek pasir warna abu-abu terpasang rapi di teras rumah subsidi Bukit Cilegon Asri, hasil pengerjaan presisi dan kokoh." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7zX0m8cskyL9r8QPlDSBFOGyReQJQjdLVRCaEXYvursIHYYMS97bB-abBBxj3xXVhEYihfCStIzn3wd-0hJhvHzTy_c0YRIuQOreQ20UrpsdgQdoETSqOmGT2f5Xj03_CCBx-r8O6fl41VcyjNsU9TTvGLPKPX8NXrpmsIXtbJYWH-v2KF2JFMPTCUqcZIQU8tuYXBM_E8jovJVXQN__b3BY3u0zq367z-hHZ6qmKh3pyBsjnsktxNA">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-[10px]">Spandek Pasir</span>
+</div>
+<div class="p-space-xs flex flex-col flex-1 justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Bukit Cilegon Asri</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] block mt-0.5">Tipe 30/60 • 4.0 x 3.0 m</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-secondary font-bold">Rangka CNP 0.75</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full h-28">
+<img class="w-full h-full object-cover" data-alt="Kanopi elegan kombinasi atap SolarTuff bening transparan dengan struktur besi hollow 4x6 di Taman Krakatau Cilegon, estetika mewah dan pencahayaan terang." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrqe3TBYPeYx-QTQTYTkw0ZeV4DkIFlg_RxxefWagdesm4iY2qKBW_VuOnsaEh3M1DyRGHZftlkmx3XGNVcj87SK8iVawKSh3LPDiLPMVSjLfIgV3qcNVqTjZtR1ecSVpwyWb1jVkmOq3vKHlXbPoe_MhrZ-55GKHFNpOLCP5Xp2EPSJnhGlXiISidFc9UnbP_tpKhtiIGIQAPqHABvZsVAacOK-suDDROFivz7wREijNsduQ90dF3HA">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-[10px]">SolarTuff Flat</span>
+</div>
+<div class="p-space-xs flex flex-col flex-1 justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Taman Krakatau, Serang</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] block mt-0.5">Tipe 36/72 • 5.0 x 3.2 m</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-primary font-bold">Anti Panas UV</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm flex flex-col">
+<div class="relative w-full h-28">
+<img class="w-full h-full object-cover" data-alt="Kanopi hollow galvanis krem minimalis dengan lis profil rapi dan talang air tertutup di Graha Asri Serang, siap menghadapi musim hujan tanpa tempias." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq6W-MZLOye9M0Z2hJOLG67PtyIAX-1f539VTmQ-IP2u85DPu5i9OsXTC0Dl4VwKUSVAMjEMyMbxD9q5urdwawPIcp2dyOQ00zoG-Q3xor-sNA3gzOSUecGhIkEGCZzeWq4x7JkU2xtJdnRDipiZAn_9xo-JILgoNZjnkHf4GvjArOEQhEH2ZDDGFgbA7jDkVYKbGe4XOz_iTczraHK4R9kRuaxFFVRMVBmrS17VE9phWJeKXiqYM2lg">
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-primary text-on-primary font-label-sm text-[10px]">Hollow 4x6</span>
+</div>
+<div class="p-space-xs flex flex-col flex-1 justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface font-bold truncate">Graha Asri Cilegon</h4>
+<span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] block mt-0.5">Tipe 36/60 • 4.2 x 3.0 m</span>
+</div>
+<div class="mt-2 flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-tertiary font-bold">Talang PVC Rapi</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Homeowner Testimonials -->
+<section class="mt-space-lg px-gutter-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Ulasan Pemilik Rumah</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">Pengalaman renovasi kanopi warga perumahan Serang &amp; Cilegon</p>
+<div class="flex flex-col gap-space-sm">
+<!-- Testi 1 -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold">
+              BP
+            </div>
+<div>
+<h5 class="font-label-md text-label-md text-on-surface font-bold">Bambang Prakoso</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Warga Puri Angsana Blok D</p>
+</div>
+</div>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          "Pengerjaan cepat 2 hari beres! Rangka hollow galvanis rapi banget, cat duconya mulus. Pas hujan deras kemarin ga berisik dan air langsung terarah ke talang."
+        </p>
+</div>
+<!-- Testi 2 -->
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-space-xs">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center font-bold">
+              RN
+            </div>
+<div>
+<h5 class="font-label-md text-label-md text-on-surface font-bold">Rina Novitasari</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Bukit Cilegon Asri Blok C2</p>
+</div>
+</div>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          "Survey lokasinya beneran gratis, tim teknisi bawain contoh potongan hollow dan atap aslinya. Jadi tenang ga takut ketipu material abal-abal."
+        </p>
+</div>
+</div>
+</section>
+<!-- Reassurance & Free Survey Consultation Container -->
+<section class="mt-space-lg px-gutter-sm">
+<div class="bg-primary text-on-primary rounded-2xl p-space-md shadow-md flex flex-col gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-on-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[24px]">explore</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm font-semibold">Survey &amp; Pengukuran Bebas Biaya</h4>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-0.5">
+            Khusus area Kota Serang, Kramatwatu, Ciruas, &amp; Cilegon. Bawa katalog fisik, ukur akurat carport Anda hari ini.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 border-t-0 bg-primary-container/40 p-2.5 rounded-lg">
+<span class="font-label-sm text-label-sm text-on-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">schedule</span>
+          Slot Survey Hari Ini: Tersisa 3 Tim
+        </span>
+<span class="font-label-sm text-label-sm font-bold text-tertiary-fixed">Jadwal Cepat</span>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // 3D Canvas Micro-interaction (Touch & Mouse Drag Rotation)
+  (function initCadViewer() {
+    const canvas = document.getElementById('cadCanvas');
+    const frame = document.getElementById('cadFrame');
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+    let currentRotateY = -18;
+    let currentRotateX = 20;
+
+    function handleStart(x, y) {
+      isDragging = true;
+      startX = x;
+      startY = y;
+    }
+
+    function handleMove(x, y) {
+      if (!isDragging) return;
+      const deltaX = x - startX;
+      const deltaY = y - startY;
+
+      currentRotateY += deltaX * 0.45;
+      currentRotateX = Math.max(-10, Math.min(50, currentRotateX - deltaY * 0.25));
+
+      frame.style.transform = `perspective(600px) rotateX(${currentRotateX}deg) rotateY(${currentRotateY}deg)`;
+      startX = x;
+      startY = y;
+    }
+
+    function handleEnd() {
+      isDragging = false;
+    }
+
+    // Touch events
+    canvas.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 1) {
+        handleStart(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    window.addEventListener('touchmove', (e) => {
+      if (isDragging && e.touches.length === 1) {
+        handleMove(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    window.addEventListener('touchend', handleEnd);
+
+    // Mouse events for desktop/tablet browser testing
+    canvas.addEventListener('mousedown', (e) => handleStart(e.clientX, e.clientY));
+    window.addEventListener('mousemove', (e) => handleMove(e.clientX, e.clientY));
+    window.addEventListener('mouseup', handleEnd);
+  })();
+
+  // Model Pill Switcher
+  function switchCadModel(modelType, element) {
+    const tabs = document.querySelectorAll('.cad-tab');
+    tabs.forEach(tab => {
+      tab.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+      tab.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+    });
+    element.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+    element.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+
+    const frame = document.getElementById('cadFrame');
+    // Subtle bounce feedback
+    frame.style.transition = 'transform 0.3s ease';
+    frame.style.transform = 'perspective(600px) rotateX(25deg) rotateY(45deg) scale(0.92)';
+    setTimeout(() => {
+      frame.style.transform = 'perspective(600px) rotateX(20deg) rotateY(-18deg) scale(1)';
+    }, 250);
+  }
+
+  // Accordion Toggle for Technical Specs
+  function toggleCadSpec() {
+    const details = document.getElementById('cadSpecDetails');
+    const icon = document.getElementById('specIcon');
+    if (details.classList.contains('hidden')) {
+      details.classList.remove('hidden');
+      details.classList.add('flex');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      details.classList.add('hidden');
+      details.classList.remove('flex');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+
+  // Hero Video audio toggle micro-interaction
+  document.getElementById('audioToggle').addEventListener('click', function(e) {
+    e.stopPropagation();
+    const icon = document.getElementById('audioIcon');
+    if (icon.textContent === 'volume_off') {
+      icon.textContent = 'volume_up';
+    } else {
+      icon.textContent = 'volume_off';
+    }
+  });
+
+  // Play button feedback
+  document.getElementById('playBtn').addEventListener('click', function() {
+    this.classList.add('scale-90');
+    setTimeout(() => {
+      this.classList.remove('scale-90');
+    }, 200);
+  });
+</script></main><aside class="fixed bottom-0 w-full z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_16px_rgba(15,23,42,0.06)]"><div class="px-gutter-sm py-space-sm flex items-center justify-between gap-space-sm">
+  <div class="flex flex-col justify-center min-w-0">
+    <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold">Layanan Prioritas</span>
+    <span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Konsultasi &amp; Survey Gratis</span>
+  </div>
+  <a class="flex-1 min-h-[48px] px-gutter-sm bg-[#25D366] hover:bg-[#20ba5a] text-[#ffffff] font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-space-xs shadow-md shadow-[#25D366]/20 transition-all active:scale-[0.98]" href="https://wa.me/" rel="noopener noreferrer" target="_blank">
+    <span class="material-symbols-outlined text-[20px]">chat</span>
+    <span class="truncate">Konsultasi via WhatsApp</span>
+  </a>
+</div></aside>
+
+</body></html>

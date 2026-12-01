@@ -1,0 +1,53 @@
+{
+  "name": "CariRumah — Ekosistem Hunian & Renovasi Subsidi",
+  "short_name": "CariRumah",
+  "description": "Platform pencarian rumah subsidi, over kredit (takeover) KPR legal notaris, dan jasa renovasi presisi hunian FLPP terpercaya di Banten.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "categories": ["lifestyle", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Katalog Rumah Subsidi",
+      "short_name": "Subsidi",
+      "description": "Jelajahi perumahan FLPP subsidi Banten",
+      "url": "/rumah-subsidi",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Katalog Takeover KPR",
+      "short_name": "Takeover",
+      "description": "Listing over kredit bebas BI checking & legalitas notaris",
+      "url": "/takeover",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Layanan RenovRumah",
+      "short_name": "Renovasi",
+      "description": "Spesialis dapur, kanopi, dan interior rumah subsidi",
+      "url": "/renovrumah",
+      "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -167,7 +167,13 @@ export default function TakeoverCatalogPage() {
                     </div>
 
                     <div className="mt-4 pt-3 flex items-center justify-between gap-3 border-t border-slate-100">
-                      <span className="text-xs text-slate-500 font-medium">{item.type}</span>
+                      <Link
+                        href={`/takeover/${item.id}`}
+                        className="inline-flex items-center gap-1 text-xs font-bold text-teal-700 hover:text-teal-900 transition-colors"
+                      >
+                        <span>Lihat Detail</span>
+                        <ChevronRight className="w-3.5 h-3.5" />
+                      </Link>
 
                       <motion.a
                         whileHover={{ scale: 1.05 }}
